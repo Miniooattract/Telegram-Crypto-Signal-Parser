@@ -30,4 +30,4 @@
 Ready to automate your trading? Head over to the releases page to download the latest version of the application.
 
 👉 [Download from Releases](../../releases)
-                                 
+                                  
